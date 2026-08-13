@@ -90,8 +90,9 @@ Login page also pre-fills `admin` / `password` for quick demos. Choose **Desktop
 
 Click the preview image below to watch the full system walkthrough:
 
-<a href="YOUR_VIDEO_URL_HERE" target="_blank">
-  <img width="100%" alt="Vehicle Information System Walkthrough" src="YOUR_PREVIEW_IMAGE_URL_HERE" style="border: 1px solid #e1e4e8;" />
+<a href="https://drive.google.com/file/d/1Gu2vn2s2Yt46vIDEpuJMg96wuR08kaLl/view?usp=drive_link" target="_blank">
+ <img width="1919" height="863" alt="image" src="https://github.com/user-attachments/assets/8ca769d8-3419-4bfd-b15e-c8845c2a0cb3" />
+
 </a>
 
 > Replace `YOUR_VIDEO_URL_HERE` (e.g. Google Drive / YouTube) and `YOUR_PREVIEW_IMAGE_URL_HERE` with your demo assets.
@@ -155,26 +156,17 @@ Search does **not** require login. Register / login is used to create accounts, 
 
 ## 🖼️ Project Screenshots
 
-<table border="0">
+<table border="0" style="width: 100%; border-collapse: collapse;">
   <tr>
-    <td width="50%">
-      <img width="100%" alt="Plate Search — Camera Scan" src="YOUR_SCREENSHOT_1_URL" />
+    <td width="50%" style="padding: 4px; vertical-align: top;">
+      <img src="https://github.com/user-attachments/assets/84c61c43-9cf7-4436-a3cb-ccdf5cc2e2d0" alt="左侧示意图" style="width: 100%; height: auto; display: block;" />
     </td>
-    <td width="50%">
-      <img width="100%" alt="Plate Search — Result" src="YOUR_SCREENSHOT_2_URL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img width="100%" alt="Login / Device Picker" src="YOUR_SCREENSHOT_3_URL" />
-    </td>
-    <td width="50%">
-      <img width="100%" alt="My Information / Dashboard" src="YOUR_SCREENSHOT_4_URL" />
+    <td width="50%" style="padding: 4px; vertical-align: top;">
+      <img src="https://github.com/user-attachments/assets/dd054bcd-653d-4088-aae0-db71af8d3644" alt="右侧示意图" style="width: 100%; height: auto; display: block;" />
     </td>
   </tr>
 </table>
 
-> Replace `YOUR_SCREENSHOT_*_URL` with GitHub / Drive image URLs (or paths under `docs/screenshots/` if you add them to the repo).
 
 ---
 

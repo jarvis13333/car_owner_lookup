@@ -1,0 +1,429 @@
+/**
+ * Comic Style — mobile shell (headers, cards, bottom nav)
+ */
+
+.mobile-header {
+    background: var(--zap, #ffbe0b);
+    color: var(--ink, #1a1a1a);
+    padding: 1rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 4px solid var(--ink, #1a1a1a);
+    box-shadow: 4px 4px 0 0 var(--ink, #1a1a1a);
+}
+
+.mobile-header h1 {
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    font-size: 1.65rem;
+    margin: 0;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink, #1a1a1a);
+    text-shadow: 2px 2px 0 #fff;
+}
+
+.mobile-header .user-info {
+    font-size: 0.85rem;
+    margin-top: 0.35rem;
+    font-weight: 700;
+}
+
+.mobile-lang-switcher {
+    margin-top: 0.5rem;
+}
+
+.mobile-lang-switcher a {
+    color: var(--ink, #1a1a1a);
+    margin: 0 0.4rem;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    border: 2px solid transparent;
+    padding: 0.15rem 0.4rem;
+}
+
+.mobile-lang-switcher a.active {
+    background: var(--ink, #1a1a1a);
+    color: var(--zap, #ffbe0b);
+    border-color: var(--ink, #1a1a1a);
+}
+
+.mobile-container {
+    padding: 1rem;
+    max-width: 100%;
+    padding-bottom: 5.5rem;
+}
+
+.mobile-welcome,
+.mobile-card,
+.mobile-features,
+.mobile-scan-card,
+.face-card {
+    background: var(--paper, #fffef0);
+    border: 4px solid var(--ink, #1a1a1a);
+    border-radius: 0;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    box-shadow: 4px 4px 0 0 var(--ink, #1a1a1a);
+}
+
+.mobile-welcome {
+    text-align: center;
+    padding: 1.5rem 1.25rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.mobile-welcome::before {
+    content: 'BAM!';
+    position: absolute;
+    top: 0.4rem;
+    right: 0.5rem;
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    color: var(--pop, #ff006e);
+    -webkit-text-stroke: 1px var(--ink, #1a1a1a);
+    font-size: 1.1rem;
+    transform: rotate(12deg);
+}
+
+.mobile-welcome h2 {
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    font-size: 1.5rem;
+    margin: 0 0 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.mobile-welcome p {
+    color: var(--ink, #1a1a1a);
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.mobile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+}
+
+.mobile-action-btn {
+    display: flex;
+    align-items: center;
+    padding: 1.1rem 1rem;
+    background: var(--paper, #fffef0);
+    border: 4px solid var(--ink, #1a1a1a);
+    border-radius: 0;
+    text-decoration: none;
+    color: var(--ink, #1a1a1a);
+    box-shadow: 4px 4px 0 0 var(--ink, #1a1a1a);
+    transition: transform 100ms, box-shadow 100ms;
+    position: relative;
+    overflow: visible;
+}
+
+.mobile-action-btn::before {
+    display: none;
+}
+
+.mobile-action-btn:active,
+.mobile-action-btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 0 var(--ink, #1a1a1a);
+}
+
+.mobile-action-btn.primary {
+    background: var(--pop, #ff006e);
+    color: #fff;
+}
+
+.mobile-action-btn.primary .content h3,
+.mobile-action-btn.primary .content p {
+    color: #fff;
+}
+
+.mobile-action-btn.success {
+    background: var(--success, #00c853);
+}
+
+.mobile-action-btn.secondary {
+    background: var(--boom, #3a86ff);
+    color: #fff;
+}
+
+.mobile-action-btn.secondary .content h3,
+.mobile-action-btn.secondary .content p {
+    color: #fff;
+}
+
+.mobile-action-btn .icon {
+    font-size: 2rem;
+    margin-right: 0.85rem;
+}
+
+.mobile-action-btn .content {
+    flex: 1;
+}
+
+.mobile-action-btn .content h3 {
+    margin: 0 0 0.2rem;
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.mobile-action-btn .content p {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink, #1a1a1a);
+}
+
+.mobile-features h3,
+.mobile-card h2 {
+    margin: 0 0 0.85rem;
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    font-size: 1.35rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.mobile-feature-item {
+    display: flex;
+    align-items: center;
+    padding: 0.65rem 0;
+    border-bottom: 2px solid var(--ink, #1a1a1a);
+}
+
+.mobile-feature-item:last-child {
+    border-bottom: none;
+}
+
+.mobile-feature-item .icon {
+    font-size: 1.4rem;
+    margin-right: 0.75rem;
+}
+
+.mobile-feature-item .text {
+    flex: 1;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink, #1a1a1a);
+}
+
+.mobile-bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-top: 4px solid var(--ink, #1a1a1a);
+    box-shadow: 0 -4px 0 0 var(--ink, #1a1a1a);
+    display: flex;
+    justify-content: space-around;
+    padding: 0.55rem 0 0.4rem;
+    z-index: 100;
+}
+
+.mobile-bottom-nav a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: var(--ink, #1a1a1a);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.25rem;
+    transition: transform 100ms, background 100ms;
+}
+
+.mobile-bottom-nav a .nav-icon,
+.mobile-bottom-nav a .icon {
+    display: block;
+    font-size: 1.35rem;
+    margin-bottom: 0.15rem;
+}
+
+.mobile-header .subtitle,
+.mobile-header .switch-device {
+    margin-top: 0.35rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.mobile-header .switch-device a,
+.mobile-header .user-info a {
+    color: var(--ink, #1a1a1a);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.mobile-footer {
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+    color: var(--ink, #1a1a1a);
+}
+
+.mobile-actions > a.btn-primary,
+.mobile-actions > a.btn-secondary,
+.photo-actions .btn-primary,
+.photo-actions .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1rem;
+    border: 3px solid var(--ink, #1a1a1a);
+    border-radius: 0;
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    box-shadow: 4px 4px 0 0 var(--ink, #1a1a1a);
+    transition: transform 100ms, box-shadow 100ms;
+    cursor: pointer;
+}
+
+.mobile-actions > a.btn-primary,
+.photo-actions .btn-primary {
+    background: var(--pop, #ff006e);
+    color: #fff;
+}
+
+.mobile-actions > a.btn-secondary,
+.photo-actions .btn-secondary {
+    background: var(--boom, #3a86ff);
+    color: #fff;
+}
+
+.mobile-actions > a.btn-primary:active,
+.mobile-actions > a.btn-secondary:active,
+.photo-actions .btn-primary:active,
+.photo-actions .btn-secondary:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 0 var(--ink, #1a1a1a);
+}
+
+.photo-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    justify-content: center;
+    margin-top: 0.85rem;
+}
+
+.face-photo-container {
+    text-align: center;
+}
+
+.face-photo-display img {
+    max-width: 180px;
+    margin: 0 auto;
+    border: 4px solid var(--ink, #1a1a1a);
+    box-shadow: 4px 4px 0 0 var(--ink, #1a1a1a);
+}
+
+#progressBar,
+#recognitionStatus #progressBar {
+    height: 1rem;
+    border: 3px solid var(--ink, #1a1a1a);
+    background: #fff;
+    margin-top: 0.5rem;
+    overflow: hidden;
+    box-shadow: 3px 3px 0 0 var(--ink, #1a1a1a);
+}
+
+#progressFill {
+    height: 100%;
+    width: 0;
+    background: var(--pop, #ff006e);
+}
+
+#recognitionStatus,
+#statusText {
+    font-weight: 700;
+    margin: 0.75rem 0;
+}
+
+.mobile-bottom-nav a.active {
+    color: var(--pop, #ff006e);
+    background: var(--zap, #ffbe0b);
+}
+
+.mobile-bottom-nav a:active {
+    transform: translateY(2px);
+}
+
+/* Scan / face mobile specifics */
+.mobile-tabs,
+.search-tabs.mobile-tabs {
+    display: flex;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.mobile-tab,
+.tab-btn.mobile-tab {
+    flex: 1;
+    padding: 0.65rem 0.35rem;
+    border: 3px solid var(--ink, #1a1a1a);
+    background: #fff;
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    box-shadow: 3px 3px 0 0 var(--ink, #1a1a1a);
+    cursor: pointer;
+}
+
+.mobile-tab.active,
+.tab-btn.mobile-tab.active {
+    background: var(--ink, #1a1a1a);
+    color: #fff;
+    box-shadow: 3px 3px 0 0 var(--pop, #ff006e);
+}
+
+.vehicle-card {
+    border: 3px solid var(--ink, #1a1a1a);
+    background: #fff;
+    padding: 0.85rem;
+    margin-bottom: 0.85rem;
+    box-shadow: 3px 3px 0 0 var(--ink, #1a1a1a);
+}
+
+.vehicle-card .vehicle-plate {
+    font-family: var(--font-display, 'Bangers', Impact, sans-serif);
+    font-size: 1.35rem;
+    background: var(--zap, #ffbe0b);
+    border: 3px solid var(--ink, #1a1a1a);
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    margin-bottom: 0.65rem;
+    letter-spacing: 0.06em;
+}
+
+.face-avatar,
+.user-avatar {
+    width: 96px;
+    height: 96px;
+    border: 4px solid var(--ink, #1a1a1a);
+    border-radius: 0;
+    box-shadow: 4px 4px 0 0 var(--ink, #1a1a1a);
+    object-fit: cover;
+    margin: 0 auto 0.75rem;
+    display: block;
+    background: var(--paper, #fffef0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mobile-action-btn,
+    .mobile-bottom-nav a {
+        transition: none;
+    }
+}
